@@ -29,7 +29,7 @@ const mockData = [
     id: 3,
     createdDate: new Date("2026-11-07").getTime(),
     emotionId: 3,
-    content: '3번 영화 내용'
+    content: '4번 영화 내용'
   },
 ]
 const reducer = (state, action) => {
@@ -99,7 +99,8 @@ function App() {
   return (
 
     <DiaryStateContext.Provider value={data}>
-      <DiaryDispatchContext.Provider value={{onCreate,onUpdate,onDelete}}>
+      <DiaryDispatchContext.Provider value={{onCreate,onUpdate,onDelete}}> 
+        
 
         <Routes>
           <Route path='/' element={<Home />} />

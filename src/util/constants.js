@@ -1,19 +1,19 @@
 export const emotionList = [
     {
         emotionId: 1,
-        emotionName: "완전 좋음"
+        emotionName: "인생 영화"
     },
     {
         emotionId: 2,
-        emotionName: "좋음"
+        emotionName: "재밌음"
     },
     {
         emotionId: 3,
-        emotionName: "그럭저럭"
+        emotionName: "무난함"
     },
     {
         emotionId: 4,
-        emotionName: "나쁨"
+        emotionName: "별로임"
     },
     {
         emotionId: 5,

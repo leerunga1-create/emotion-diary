@@ -38,7 +38,7 @@ const Home = () => {
         <div>
             <Header
                 leftChild={<Button text="<" onClick={onDecreamentMonth} />}
-                title={`${pivotDate.getFullYear()}년 ${pivotDate.getMonth() + 1}월`}
+                title={`${pivotDate.getFullYear()}년 ${pivotDate.getMonth() + 1}월 영화 다이어리`}
                 rightChild={<Button text=">" onClick={onIncreamentMonth} />}
             />
 
