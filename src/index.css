@@ -1,8 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap');
+
 
 body * {
-    font-family: 'Nanum Pen Script', cursive;
+    font-family: 'Gowun Batang', serif;
 }
+
 html,
 body {
     margin: 0;
