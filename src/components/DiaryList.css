@@ -13,6 +13,7 @@
 }
 .DiaryList .menu-bar button{
     flex: 1;
+    background-color: burlywood;
 }
 
 .search {
