@@ -14,3 +14,31 @@
 .DiaryList .menu-bar button{
     flex: 1;
 }
+
+.search {
+    width: 280px;
+    height: 42px;
+    padding: 0 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background-color: #f8f8f8;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.25s ease;
+}
+
+.search::placeholder {
+    color: #aaa;
+}
+
+.search:hover {
+    border-color: #b5b5b5;
+}
+
+.search:focus {
+    background-color: #fff;
+    border-color: #999;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05);
+}

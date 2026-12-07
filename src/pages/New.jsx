@@ -9,7 +9,7 @@ const New = () => {
     const nav = useNavigate()
     const { onCreate } = useContext(DiaryDispatchContext)
 
-    useTitle('새 일기 쓰기')
+    useTitle('새 영화평 쓰기')
     const onSubmit = (input) => {
         onCreate(
             input.createdDate.getTime(),
@@ -20,7 +20,7 @@ const New = () => {
     }
     return (
         <div>
-            <Header title="새 일기 쓰기"
+            <Header title="새 영화평 쓰기"
                 leftChild={<Button
                     onClick={() => nav(-1)}
                     text="< 뒤로가기" />}
