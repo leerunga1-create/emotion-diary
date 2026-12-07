@@ -3,7 +3,7 @@
     align-items: center;
     gap: 15px;
     padding: 15px 0;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--border);
 }
 
 .img-section {
@@ -39,17 +39,14 @@
 .img-section.bg-5 {
     background-color: rgb(253, 86, 95);
 }
-
-.info-section {
+.info-section{
     flex: 1;
     cursor: pointer;
 }
-
-.info-section .content {
+.info-section .content{
     font-size: 18px;
 }
-
-.info-section .created-date {
+.info-section .created-date{
     font-size: 25px;
     font-weight: bold;
 }

@@ -9,7 +9,7 @@
 
 .Editor section input,
 .Editor section textarea {
-    background-color: #eee;
+    background-color: var(--sub-bg);
     border: none;
     border-radius: 5px;
     padding: 10px 20px;
@@ -32,9 +32,8 @@
     /* width: 100%; */
     min-height: 200px;
 }
-
-.emotion-section {
+.emotion-section{
     display: flex;
-    gap: 5px;
+    gap:5px;
     align-items: center;
 }
